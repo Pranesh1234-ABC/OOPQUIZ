@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OOP Concepts Quiz</title>
+</head>
+<body>
+    <h2>OOP Concepts Quiz</h2>
+    <form action="SubmitQuizServlet" method="post">
+        <p>1. What does OOP stand for?</p>
+        <input type="radio" name="q1" value="A"> Object-Oriented Programming<br>
+        <input type="radio" name="q1" value="B"> Only Object Processing<br>
+        <input type="radio" name="q1" value="C"> Optional Object Parameters<br><br>
+
+        <p>2. Which concept allows the use of the same method name with different implementations?</p>
+        <input type="radio" name="q2" value="A"> Inheritance<br>
+        <input type="radio" name="q2" value="B"> Polymorphism<br>
+        <input type="radio" name="q2" value="C"> Encapsulation<br><br>
+
+        <p>3. Which keyword is used to inherit a class in Java?</p>
+        <input type="radio" name="q3" value="A"> inherits<br>
+        <input type="radio" name="q3" value="B"> extends<br>
+        <input type="radio" name="q3" value="C"> implements<br><br>
+
+        <p>4. What is it called when an object hides its internal details?</p>
+        <input type="radio" name="q4" value="A"> Abstraction<br>
+        <input type="radio" name="q4" value="B"> Inheritance<br>
+        <input type="radio" name="q4" value="C"> Polymorphism<br><br>
+
+        <p>5. Which principle restricts direct access to some components of an object?</p>
+        <input type="radio" name="q5" value="A"> Encapsulation<br>
+        <input type="radio" name="q5" value="B"> Abstraction<br>
+        <input type="radio" name="q5" value="C"> Inheritance<br><br>
+
+        <input type="submit" value="Submit Quiz">
+    </form>
+</body>
+</html>
